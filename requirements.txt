@@ -1,0 +1,20 @@
+# Requisitos do Projeto Busca SEI-GEO
+# Para instalar: pip install -r requirements.txt
+
+# Framework Web
+streamlit>=1.42.2
+
+# Automação de Navegadores
+playwright>=1.41.0
+pytest-playwright>=0.7.0
+
+# Utilidades
+requests>=2.31.0
+
+# Opcional: Validação de tipos de arquivo
+# python-magic>=0.4.27
+
+# Desenvolvimento (opcional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
