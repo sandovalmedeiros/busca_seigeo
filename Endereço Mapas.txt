@@ -1,0 +1,42 @@
+Endereço Mapas:
+
+https://portal.geo.sei.ba.gov.br/portal/apps/sites/#/seigeo/pages/mapas
+
+Endereço Mapas Municipais:
+
+https://portal.geo.sei.ba.gov.br/portal/apps/sites/#/seigeo/apps/3b7a2ecc5ad64b77b3c2886235d31857/explore
+
+Clicar em Selecione o município:
+
+Digitar o município desejado.
+
+
+
+Sobre o aplicativo
+
+O aplicativo de Mapoteca Digital - Mapas Municipias permite a busca,visualização, impressão e download dos mapas municipais em formato PDF.
+
+Estão disponíveis os mapas de 2010 (anteriores ao projeto de atualização de limites autorizado pela Lei nº 12.057 de 11 de janeiro de 2011)
+e os mapas vigentes.
+
+ 
+Instruções de uso
+
+Para buscar o mapa de um  município existem dois caminhos:
+
+1- Selecionar o município de uma lista.
+
+Neste caso basta selecionar o município desejado na lista disponível no cantor direito do cabeçalho do aplicativo.
+
+Também é possível digitar caracteres e a lista vai sendo filtrada com os nome de municípios que tenham a sequencia em qualquer parte do nome. Uma boa prática é digitar pelo menos os três primeiro caracteres do nome do município desejado.
+
+2- Selecionar o município diretamente sobre o mapa.
+
+Neste caso é necessário primeiramente ativar a ferramenta de seleção disponível no canto superior esquerdo do mapa com algumas opções de ponto, linha e área.
+
+Em seguida aplicar o tipo de seleção. A seleção por ponto permite a busca de um município e as de linha e área permitem a busca de múltiplos municípios.
+
+Atentar que a seleção direta sobre o mapa afeta a lista de municípios citada no item 1. Para limpar a seleção, utilize a opção de impar seleção existente ao lado da ferramenta de seleção.
+
+ 
+Para um melhor visualização dos mapas aplique a opção de maximização da área de apresentação dos mapas. Para isso basta clicar sobre o "x" que aparece quando passamos o cursor do mouse sobre o canto superior direito da caixa de apresentação dos mapas.
